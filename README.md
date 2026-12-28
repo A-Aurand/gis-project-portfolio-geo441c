@@ -7,8 +7,10 @@ Alayna Aurand
 
 ## Contents
 
-### Basic Mapping
-Contains weekly assignment submissions for the class
+### Weekly Assignments
+Contains weekly assignment submissions for the class, where I was required to follow a set of instructions, then fill in information in the provided Google Colab Notebook.
+
+#### Basic Mapping
 
 - Week 1 Assignment
    - [Basic map elements for first map in ArcGIS Pro](basic-mapping/CloquetForestryCenter_BasicMapElements.ipynb)
@@ -23,7 +25,7 @@ Contains weekly assignment submissions for the class
    - [Georeferencing a map](basic-mapping/HistoricalOxfordMap_Georeferencing.ipynb)
 
 
-### Vector Analysis
+#### Vector Analysis
 Contains weekly assignment submissions for the class that focus on vector analysis
 
 - Week 5 Assignment
@@ -36,14 +38,14 @@ Contains weekly assignment submissions for the class that focus on vector analys
    - [Joining Geodatabases to compiled census data](vector-analysis/SchoolPop&PovertyLine_CensusDataJoins.ipynb)
 
 
-### Raster Analysis
+#### Raster Analysis
 Contains weekly assignment submissions for the class that focus on raster analysis
 
 - Week 10 Assignment
    - [Calculating NDVI and Zonal Statistics](raster-analysis/ThomasFire_NDVIAndZonalStatistics.ipynb)
 
 
-### Web Mapping
+#### Web Mapping
 Contains maps and assignments created through ArcGIS Online
 
 - Week 8 Activity
