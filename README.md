@@ -13,16 +13,16 @@ Contains weekly assignment submissions for the class, where I was required to fo
 #### Basic Mapping
 
 - Week 1 Assignment
-   - [Basic map elements for first map in ArcGIS Pro](basic-mapping/CloquetForestryCenter_BasicMapElements.ipynb)
+   - [Basic map elements for first map in ArcGIS Pro](basic-mapping/GEO441_Week1.ipynb)
 
 - Week 2 Assignment
-   - [Multiple map frames in one layout](basic-mapping/CloquetVegetation_MultipleMapFrames.ipynb)
+   - [Multiple map frames in one layout](basic-mapping/GEO441_Week2.ipynb)
  
 - Week 3 Assignment
-   - [Multiple projections within one layout](basic-mapping/MinnesotaCounties_DifferentProjections.ipynb)
+   - [Multiple projections within one layout](basic-mapping/GEO441_Week3.ipynb)
  
 - Week 4 Assignment
-   - [Georeferencing a map](basic-mapping/HistoricalOxfordMap_Georeferencing.ipynb)
+   - [Georeferencing a map](basic-mapping/GEO441_Week4Activity.ipynb)
 
 
 #### Vector Analysis
