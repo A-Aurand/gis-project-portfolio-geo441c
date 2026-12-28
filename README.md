@@ -29,20 +29,20 @@ Contains weekly assignment submissions for the class, where I was required to fo
 Contains weekly assignment submissions for the class that focus on vector analysis
 
 - Week 5 Assignment
-   - [Querying spatial data and choropleth maps](vector-analysis/SoilFertility&AgeIndex_TableDataCalculations.ipynb)
+   - [Querying spatial data and choropleth maps](vector-analysis/GEO441_Week5.ipynb)
  
 - Week 11 Assignment
    - [Buffer analysis on point data](vector-analysis/JohnSnow_GeospatialAnalysis_Buffers.ipynb)
 
  - Week 13 Assignment
-   - [Joining Geodatabases to compiled census data](vector-analysis/SchoolPop&PovertyLine_CensusDataJoins.ipynb)
+   - [Joining Geodatabases to compiled census data](vector-analysis/GEO441_Week13.ipynb)
 
 
 #### Raster Analysis
 Contains weekly assignment submissions for the class that focus on raster analysis
 
 - Week 10 Assignment
-   - [Calculating NDVI and Zonal Statistics](raster-analysis/ThomasFire_NDVIAndZonalStatistics.ipynb)
+   - [Calculating NDVI and Zonal Statistics](raster-analysis/ThomasFire_NDVI_ZonalStatisticsv2.ipynb)
 
 
 #### Web Mapping
