@@ -54,4 +54,5 @@ Contains maps and assignments created through ArcGIS Online
 ### Final Project
 Material created for class final project
 
+- Final Project Proposal: [Google Slides](https://docs.google.com/presentation/d/1R9AE5thPwZKAt5A2fkfsn7o3McwjqCNgJmiqELIH-8Y/edit?usp=sharing)
 - Final Project Deliverable: [Storymap](https://arcg.is/1GqXrS2)
